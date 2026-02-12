@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>루미에르 피부관리실 | 프로그램</title>
+  <link rel="stylesheet" href="styles.css" />
+  <script>
+    (function () {
+      var theme = localStorage.getItem("lumiere_theme") || "dark";
+      document.documentElement.dataset.theme = theme;
+    })();
+  </script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="logo">루미에르<span>피부관리실</span></a>
+      <nav class="main-nav">
+        <a href="index.html">브랜드</a>
+        <a href="about.html">소개</a>
+        <a href="services.html" class="active">프로그램</a>
+        <a href="gallery.html">갤러리</a>
+        <a href="contact.html">오시는길</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-hero">
+      <div class="container">
+        <p class="kicker">Programs</p>
+        <h1>피부 컨디션에 맞춘 맞춤 프로그램</h1>
+        <p class="sub">
+          단순한 일회성 케어가 아닌, 체계적인 관리 플랜으로
+          피부 고민을 단계적으로 개선합니다.
+        </p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container cards-grid">
+        <article class="card service-card">
+          <h2>수분·진정 케어</h2>
+          <p class="card-desc">
+            예민하고 건조해진 피부를 위한 저자극 진정 프로그램
+          </p>
+          <ul class="program-list">
+            <li>피부 진단 & 수분 밸런스 체크</li>
+            <li>딥 클렌징 & 수분 필링</li>
+            <li>수분·진정 앰플 & 마스크</li>
+            <li>마무리 핸드·데콜테 마사지</li>
+          </ul>
+          <p class="card-note">약 75분 · 민감성 피부 추천</p>
+        </article>
+
+        <article class="card service-card">
+          <h2>탄력·리프팅 케어</h2>
+          <p class="card-desc">
+            탄력 저하와 잔주름이 고민인 피부를 위한 집중 관리
+          </p>
+          <ul class="program-list">
+            <li>탄력 체크 & 상담</li>
+            <li>콜라겐·탄력 앰플 관리</li>
+            <li>리프팅 마사지 & 팩</li>
+            <li>홈케어 루틴 코칭</li>
+          </ul>
+          <p class="card-note">약 90분 · 4주 집중 코스 운영</p>
+        </article>
+
+        <article class="card service-card">
+          <h2>클리어 트러블 케어</h2>
+          <p class="card-desc">
+            유수분 밸런스 조절과 진정에 초점을 맞춘 트러블 케어
+          </p>
+          <ul class="program-list">
+            <li>생활 습관 & 피부 타입 분석</li>
+            <li>피지·모공 집중 관리</li>
+            <li>진정·항균 마스크</li>
+            <li>재발 방지를 위한 홈케어 가이드</li>
+          </ul>
+          <p class="card-note">약 80분 · 정기 관리 시 추천</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section section-muted">
+      <div class="container">
+        <h2>이용 안내</h2>
+        <div class="info-grid">
+          <div>
+            <h3>예약 방식</h3>
+            <p>모든 프로그램은 100% 예약제로 운영됩니다.</p>
+            <p>원활한 진행을 위해 최소 하루 전 예약을 부탁드립니다.</p>
+          </div>
+          <div>
+            <h3>상담 시간</h3>
+            <p>첫 방문 시, 프로그램 시작 전 별도의 상담 시간이 포함됩니다.</p>
+            <p>피부 상태에 따라 프로그램 구성이 일부 달라질 수 있습니다.</p>
+          </div>
+          <div>
+            <h3>알레르기 안내</h3>
+            <p>사용 성분에 대한 알레르기나 특이 체질이 있으신 경우,</p>
+            <p>반드시 사전에 말씀해 주세요.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© 2026 루미에르 피부관리실 · All Rights Reserved.</p>
+    </div>
+  </footer>
+  <script>
+    (function () {
+      const defaultServices = [
+        {
+          title: "수분·진정 케어",
+          desc: "예민하고 건조해진 피부를 위한 저자극 진정 프로그램",
+          items: [
+            "피부 진단 & 수분 밸런스 체크",
+            "딥 클렌징 & 수분 필링",
+            "수분·진정 앰플 & 마스크",
+            "마무리 핸드·데콜테 마사지",
+          ],
+          note: "약 75분 · 민감성 피부 추천",
+        },
+        {
+          title: "탄력·리프팅 케어",
+          desc: "탄력 저하와 잔주름이 고민인 피부를 위한 집중 관리",
+          items: [
+            "탄력 체크 & 상담",
+            "콜라겐·탄력 앰플 관리",
+            "리프팅 마사지 & 팩",
+            "홈케어 루틴 코칭",
+          ],
+          note: "약 90분 · 4주 집중 코스 운영",
+        },
+        {
+          title: "클리어 트러블 케어",
+          desc: "유수분 밸런스 조절과 진정에 초점을 맞춘 트러블 케어",
+          items: [
+            "생활 습관 & 피부 타입 분석",
+            "피지·모공 집중 관리",
+            "진정·항균 마스크",
+            "재발 방지를 위한 홈케어 가이드",
+          ],
+          note: "약 80분 · 정기 관리 시 추천",
+        },
+      ];
+
+      let stored;
+      try {
+        const raw = localStorage.getItem("lumiere_services");
+        stored = raw ? JSON.parse(raw) : null;
+      } catch (e) {
+        stored = null;
+      }
+      const data =
+        Array.isArray(stored) && stored.length === 3 ? stored : defaultServices;
+
+      const cards = document.querySelectorAll(".service-card");
+      data.forEach((svc, idx) => {
+        const card = cards[idx];
+        if (!card) return;
+        const titleEl = card.querySelector("h2");
+        const descEl = card.querySelector(".card-desc");
+        const listEl = card.querySelector(".program-list");
+        const noteEl = card.querySelector(".card-note");
+        if (titleEl && svc.title) titleEl.textContent = svc.title;
+        if (descEl && svc.desc) descEl.textContent = svc.desc;
+        if (noteEl && svc.note) noteEl.textContent = svc.note;
+        if (listEl && Array.isArray(svc.items) && svc.items.length) {
+          listEl.innerHTML = "";
+          svc.items.forEach((item) => {
+            const li = document.createElement("li");
+            li.textContent = item;
+            listEl.appendChild(li);
+          });
+        }
+      });
+    })();
+  </script>
+</body>
+</html>
+

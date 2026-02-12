@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>루미에르 피부관리실 | 갤러리</title>
+  <link rel="stylesheet" href="styles.css" />
+  <script>
+    (function () {
+      var theme = localStorage.getItem("lumiere_theme") || "dark";
+      document.documentElement.dataset.theme = theme;
+    })();
+  </script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="logo">루미에르<span>피부관리실</span></a>
+      <nav class="main-nav">
+        <a href="index.html">브랜드</a>
+        <a href="about.html">소개</a>
+        <a href="services.html">프로그램</a>
+        <a href="gallery.html" class="active">갤러리</a>
+        <a href="contact.html">오시는길</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-hero">
+      <div class="container">
+        <p class="kicker">Gallery</p>
+        <h1>루미에르의 분위기를 미리 만나보세요</h1>
+        <p class="sub">
+          실제 인테리어와 관리실 이미지를 넣어 사용하시면 됩니다.<br />
+          현재는 샘플 레이아웃으로 구성되어 있습니다.
+        </p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container gallery-grid">
+        <figure class="gallery-item">
+          <div class="img-placeholder"></div>
+          <figcaption>리셉션 & 대기 공간</figcaption>
+        </figure>
+        <figure class="gallery-item">
+          <div class="img-placeholder"></div>
+          <figcaption>아늑한 관리실 전경</figcaption>
+        </figure>
+        <figure class="gallery-item">
+          <div class="img-placeholder"></div>
+          <figcaption>관리실 내부 디테일</figcaption>
+        </figure>
+        <figure class="gallery-item">
+          <div class="img-placeholder"></div>
+          <figcaption>사용 중인 스킨케어 제품</figcaption>
+        </figure>
+        <figure class="gallery-item">
+          <div class="img-placeholder"></div>
+          <figcaption>수건 & 린넨 세팅</figcaption>
+        </figure>
+        <figure class="gallery-item">
+          <div class="img-placeholder"></div>
+          <figcaption>은은한 무드 조명</figcaption>
+        </figure>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© 2026 루미에르 피부관리실 · All Rights Reserved.</p>
+    </div>
+  </footer>
+  <script>
+    (function () {
+      let stored;
+      try {
+        const raw = localStorage.getItem("lumiere_gallery");
+        stored = raw ? JSON.parse(raw) : null;
+      } catch (e) {
+        stored = null;
+      }
+      if (!Array.isArray(stored) || !stored.length) {
+        return;
+      }
+      const grid = document.querySelector(".gallery-grid");
+      if (!grid) return;
+      grid.innerHTML = "";
+
+      stored.forEach((item) => {
+        const figure = document.createElement("figure");
+        figure.className = "gallery-item";
+
+        if (item.url) {
+          const img = document.createElement("img");
+          img.src = item.url;
+          img.alt = item.caption || "";
+          figure.appendChild(img);
+        } else {
+          const placeholder = document.createElement("div");
+          placeholder.className = "img-placeholder";
+          figure.appendChild(placeholder);
+        }
+
+        const cap = document.createElement("figcaption");
+        cap.textContent = item.caption || "";
+        figure.appendChild(cap);
+
+        grid.appendChild(figure);
+      });
+    })();
+  </script>
+</body>
+</html>
+
