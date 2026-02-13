@@ -217,24 +217,35 @@ h1 {
 }
 
 .btn.primary {
+  border-color: var(--accent-main);
+  color: var(--accent-soft);
+  background: rgba(198, 167, 94, 0.16);
+}
+
+.hero-actions .btn.primary {
+  color: transparent;
+  background: rgba(198, 167, 94, 0.16);
+  border: 1.5px solid var(--accent-soft);
+  box-shadow: inset 0 0 0 1px var(--accent-soft);
+  background-image: linear-gradient(135deg, var(--accent-main), var(--accent-soft));
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.btn.primary:hover {
+  background: rgba(198, 167, 94, 0.26);
+}
+
+.btn.ghost {
   background: linear-gradient(135deg, var(--accent-main), var(--accent-soft));
   color: #0f0f10;
   box-shadow: 0 14px 32px rgba(0, 0, 0, 0.6);
 }
 
-.btn.primary:hover {
+.btn.ghost:hover {
   transform: translateY(-1px);
   box-shadow: 0 20px 48px rgba(0, 0, 0, 0.8);
-}
-
-.btn.ghost {
-  border-color: var(--text-muted);
-  color: var(--text-main);
-  background: rgba(0, 0, 0, 0.2);
-}
-
-.btn.ghost:hover {
-  background: var(--bg-soft);
 }
 
 .btn.full {
@@ -275,6 +286,59 @@ h1 {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
   gap: 1.8rem;
+}
+
+.reviews-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 1.8rem;
+  margin-bottom: 2rem;
+}
+
+.review-card {
+  background: var(--bg-card-from);
+  border: 1px solid var(--border-soft);
+  border-radius: 12px;
+  padding: 1.8rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.review-stars {
+  font-size: 1.1rem;
+  letter-spacing: 0.15em;
+}
+
+.review-text {
+  font-size: 0.9rem;
+  line-height: 1.6;
+  color: var(--text-muted);
+  font-style: italic;
+}
+
+.review-author {
+  font-size: 0.85rem;
+  color: var(--text-muted);
+  font-weight: 500;
+}
+
+.rating-summary {
+  text-align: center;
+  padding: 1.5rem;
+  background: rgba(198, 167, 94, 0.1);
+  border-radius: 12px;
+}
+
+.rating-text {
+  font-size: 1rem;
+  color: var(--text-main);
+}
+
+.rating-score {
+  font-weight: 700;
+  color: var(--accent-main);
+  font-size: 1.1rem;
 }
 
 .info-grid {
